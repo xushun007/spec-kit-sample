@@ -1,3 +1,14 @@
+一个基于SSD 驱动构建的分布式ID 生成器。
+
+通过SSD 流程的几条关键命令构建了本系统：
+- specify init spec-kit-sample
+- /speckit.constitution Create principles focused on code quality, testing standards, user experience consistency, and performance requirements
+- /speckit.specify 构建一个分布式ID 生成器
+- /speckit.plan 使用Java技术栈
+- /speckit.tasks
+- /speckit.implement
+
+------------------------------------
 # Snowflake ID Generator
 
 > 基于Snowflake算法的分布式唯一ID生成服务
