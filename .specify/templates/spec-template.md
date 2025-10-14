@@ -1,115 +1,116 @@
-# Feature Specification: [FEATURE NAME]
+# Feature Specification: [FEATURE_NAME]
 
-**Feature Branch**: `[###-feature-name]`  
-**Created**: [DATE]  
-**Status**: Draft  
-**Input**: User description: "$ARGUMENTS"
+**Version**: 1.0.0
+**Status**: Draft
+**Created**: [DATE]
+**Last Updated**: [DATE]
 
-## User Scenarios & Testing *(mandatory)*
+## Overview
 
-<!--
-  IMPORTANT: User stories should be PRIORITIZED as user journeys ordered by importance.
-  Each user story/journey must be INDEPENDENTLY TESTABLE - meaning if you implement just ONE of them,
-  you should still have a viable MVP (Minimum Viable Product) that delivers value.
-  
-  Assign priorities (P1, P2, P3, etc.) to each story, where P1 is the most critical.
-  Think of each story as a standalone slice of functionality that can be:
-  - Developed independently
-  - Tested independently
-  - Deployed independently
-  - Demonstrated to users independently
--->
+### Feature Summary
 
-### User Story 1 - [Brief Title] (Priority: P1)
+[One paragraph describing what this feature does and why it matters]
 
-[Describe this user journey in plain language]
+### Business Value
 
-**Why this priority**: [Explain the value and why it has this priority level]
+[Why this feature is important - business impact, user benefits, strategic alignment]
 
-**Independent Test**: [Describe how this can be tested independently - e.g., "Can be fully tested by [specific action] and delivers [specific value]"]
+### Target Users
 
-**Acceptance Scenarios**:
+[Who will use this feature - personas, roles, user segments]
 
-1. **Given** [initial state], **When** [action], **Then** [expected outcome]
-2. **Given** [initial state], **When** [action], **Then** [expected outcome]
+## User Scenarios & Testing
+
+### Primary User Flow
+
+**As a** [user type]
+**I want to** [action/goal]
+**So that** [benefit/value]
+
+**Acceptance Criteria**:
+- [ ] [Specific, testable criterion 1]
+- [ ] [Specific, testable criterion 2]
+- [ ] [Specific, testable criterion 3]
+
+### Edge Cases & Error Scenarios
+
+1. **[Edge Case Name]**:
+   - Condition: [When does this occur]
+   - Expected behavior: [What should happen]
+   - User feedback: [What user sees/experiences]
+
+## Functional Requirements
+
+### Core Requirements
+
+1. **[REQ-001]: [Requirement Name]**
+   - Description: [What the system must do]
+   - Acceptance: [How to verify it works]
+   - Priority: [P1/P2/P3]
+
+2. **[REQ-002]: [Requirement Name]**
+   - Description: [What the system must do]
+   - Acceptance: [How to verify it works]
+   - Priority: [P1/P2/P3]
+
+### Non-Functional Requirements
+
+- **Performance**: [Response time, throughput requirements]
+- **Security**: [Authentication, authorization, data protection needs]
+- **Accessibility**: [WCAG compliance level, specific needs]
+- **Scalability**: [Expected load, growth considerations]
+
+## Success Criteria
+
+The feature is successful when:
+
+1. **[Measurable Outcome 1]**: [e.g., Users complete task in under 2 minutes]
+2. **[Measurable Outcome 2]**: [e.g., 95% of operations complete without errors]
+3. **[Business Metric]**: [e.g., User satisfaction score improves by 20%]
+
+## Key Entities
+
+### [Entity 1 Name]
+
+**Attributes**:
+- [attribute1]: [type/description]
+- [attribute2]: [type/description]
+
+**Relationships**:
+- [relationship to other entities]
+
+**Validation Rules**:
+- [business rules for this entity]
+
+## Scope & Boundaries
+
+### In Scope
+
+- [What IS included in this feature]
+- [Specific capabilities being delivered]
+
+### Out of Scope
+
+- [What is NOT included]
+- [Features for future iterations]
+
+## Dependencies & Assumptions
+
+### Dependencies
+
+- [External services, APIs, or features this depends on]
+
+### Assumptions
+
+- [Assumptions made during specification]
+- [Defaults chosen where requirements were unclear]
+
+## Open Questions
+
+[NEEDS CLARIFICATION] markers should be minimal (max 3). Document them here:
+
+1. **[Question Topic]**: [What needs clarification and why it matters]
 
 ---
 
-### User Story 2 - [Brief Title] (Priority: P2)
-
-[Describe this user journey in plain language]
-
-**Why this priority**: [Explain the value and why it has this priority level]
-
-**Independent Test**: [Describe how this can be tested independently]
-
-**Acceptance Scenarios**:
-
-1. **Given** [initial state], **When** [action], **Then** [expected outcome]
-
----
-
-### User Story 3 - [Brief Title] (Priority: P3)
-
-[Describe this user journey in plain language]
-
-**Why this priority**: [Explain the value and why it has this priority level]
-
-**Independent Test**: [Describe how this can be tested independently]
-
-**Acceptance Scenarios**:
-
-1. **Given** [initial state], **When** [action], **Then** [expected outcome]
-
----
-
-[Add more user stories as needed, each with an assigned priority]
-
-### Edge Cases
-
-<!--
-  ACTION REQUIRED: The content in this section represents placeholders.
-  Fill them out with the right edge cases.
--->
-
-- What happens when [boundary condition]?
-- How does system handle [error scenario]?
-
-## Requirements *(mandatory)*
-
-<!--
-  ACTION REQUIRED: The content in this section represents placeholders.
-  Fill them out with the right functional requirements.
--->
-
-### Functional Requirements
-
-- **FR-001**: System MUST [specific capability, e.g., "allow users to create accounts"]
-- **FR-002**: System MUST [specific capability, e.g., "validate email addresses"]  
-- **FR-003**: Users MUST be able to [key interaction, e.g., "reset their password"]
-- **FR-004**: System MUST [data requirement, e.g., "persist user preferences"]
-- **FR-005**: System MUST [behavior, e.g., "log all security events"]
-
-*Example of marking unclear requirements:*
-
-- **FR-006**: System MUST authenticate users via [NEEDS CLARIFICATION: auth method not specified - email/password, SSO, OAuth?]
-- **FR-007**: System MUST retain user data for [NEEDS CLARIFICATION: retention period not specified]
-
-### Key Entities *(include if feature involves data)*
-
-- **[Entity 1]**: [What it represents, key attributes without implementation]
-- **[Entity 2]**: [What it represents, relationships to other entities]
-
-## Success Criteria *(mandatory)*
-
-<!--
-  ACTION REQUIRED: Define measurable success criteria.
-  These must be technology-agnostic and measurable.
--->
-
-### Measurable Outcomes
-
-- **SC-001**: [Measurable metric, e.g., "Users can complete account creation in under 2 minutes"]
-- **SC-002**: [Measurable metric, e.g., "System handles 1000 concurrent users without degradation"]
-- **SC-003**: [User satisfaction metric, e.g., "90% of users successfully complete primary task on first attempt"]
-- **SC-004**: [Business metric, e.g., "Reduce support tickets related to [X] by 50%"]
+**Note**: This specification focuses on WHAT users need and WHY, not HOW to implement. No technical implementation details should appear in this document.

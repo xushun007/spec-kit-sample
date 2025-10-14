@@ -1,0 +1,28 @@
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+  external_labels:
+    cluster: 'id-generator-cluster'
+    environment: 'production'
+
+scrape_configs:
+  - job_name: 'id-generator-1'
+    metrics_path: '/actuator/prometheus'
+    static_configs:
+      - targets: ['id-generator-1:8080']
+        labels:
+          instance: 'id-generator-1'
+          worker_id: '1'
+
+  - job_name: 'id-generator-2'
+    metrics_path: '/actuator/prometheus'
+    static_configs:
+      - targets: ['id-generator-2:8080']
+        labels:
+          instance: 'id-generator-2'
+          worker_id: '2'
+
+  - job_name: 'prometheus'
+    static_configs:
+      - targets: ['localhost:9090']
+

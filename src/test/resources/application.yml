@@ -1,0 +1,47 @@
+server:
+  port: 0  # 随机端口用于测试
+
+spring:
+  application:
+    name: id-generator-test
+  mvc:
+    pathmatch:
+      matching-strategy: ant_path_matcher
+
+# Snowflake配置
+snowflake:
+  worker-id: 1
+  epoch: 1704067200000
+  wait-on-clock-rollback: false
+  max-wait-millis: 5000
+
+# Actuator配置
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,prometheus,metrics,info
+  endpoint:
+    health:
+      show-details: always
+      show-components: always
+    prometheus:
+      enabled: true
+  metrics:
+    export:
+      prometheus:
+        enabled: true
+
+# Swagger配置（测试时禁用）
+springfox:
+  documentation:
+    enabled: false
+    swagger-ui:
+      enabled: false
+
+# 日志配置
+logging:
+  level:
+    root: INFO
+    com.example.idgen: DEBUG
+

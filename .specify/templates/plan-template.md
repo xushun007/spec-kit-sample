@@ -1,104 +1,169 @@
-# Implementation Plan: [FEATURE]
+# Implementation Plan: [FEATURE_NAME]
 
-**Branch**: `[###-feature-name]` | **Date**: [DATE] | **Spec**: [link]
-**Input**: Feature specification from `/specs/[###-feature-name]/spec.md`
-
-**Note**: This template is filled in by the `/speckit.plan` command. See `.specify/templates/commands/plan.md` for the execution workflow.
-
-## Summary
-
-[Extract from feature spec: primary requirement + technical approach from research]
+**Version**: 1.0.0
+**Created**: [DATE]
+**Last Updated**: [DATE]
 
 ## Technical Context
 
-<!--
-  ACTION REQUIRED: Replace the content in this section with the technical details
-  for the project. The structure here is presented in advisory capacity to guide
-  the iteration process.
--->
+### Technology Stack
 
-**Language/Version**: [e.g., Python 3.11, Swift 5.9, Rust 1.75 or NEEDS CLARIFICATION]  
-**Primary Dependencies**: [e.g., FastAPI, UIKit, LLVM or NEEDS CLARIFICATION]  
-**Storage**: [if applicable, e.g., PostgreSQL, CoreData, files or N/A]  
-**Testing**: [e.g., pytest, XCTest, cargo test or NEEDS CLARIFICATION]  
-**Target Platform**: [e.g., Linux server, iOS 15+, WASM or NEEDS CLARIFICATION]
-**Project Type**: [single/web/mobile - determines source structure]  
-**Performance Goals**: [domain-specific, e.g., 1000 req/s, 10k lines/sec, 60 fps or NEEDS CLARIFICATION]  
-**Constraints**: [domain-specific, e.g., <200ms p95, <100MB memory, offline-capable or NEEDS CLARIFICATION]  
-**Scale/Scope**: [domain-specific, e.g., 10k users, 1M LOC, 50 screens or NEEDS CLARIFICATION]
+- **Frontend**: [Framework, version]
+- **Backend**: [Language, framework, version]
+- **Database**: [Type, version]
+- **Infrastructure**: [Hosting, services]
+
+### Key Dependencies
+
+- [Library/service 1]: [Version, purpose]
+- [Library/service 2]: [Version, purpose]
+
+### Integration Points
+
+- [External service/API 1]: [How it's used]
+- [External service/API 2]: [How it's used]
 
 ## Constitution Check
 
-*GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
+Review against project constitution principles:
 
-[Gates determined based on constitution file]
+### Code Quality Excellence
+- [ ] Code review process defined
+- [ ] Linting and static analysis configured
+- [ ] Clear naming conventions established
+- [ ] Documentation standards met
 
-## Project Structure
+### Testing Standards & Discipline
+- [ ] Test coverage targets defined (Unit: 90%, Integration: 70%)
+- [ ] Test strategy documented (unit/integration/e2e split)
+- [ ] CI/CD test gates configured
+- [ ] Test data and fixtures planned
 
-### Documentation (this feature)
+### User Experience Consistency
+- [ ] Design system components identified
+- [ ] Accessibility requirements (WCAG 2.1 AA) planned
+- [ ] Responsive design breakpoints defined
+- [ ] Error handling UX designed
+- [ ] Loading states and feedback mechanisms planned
+
+### Performance Requirements
+- [ ] Performance targets defined (load time <2s, API <500ms)
+- [ ] Optimization strategy documented (caching, lazy loading)
+- [ ] Performance monitoring configured
+- [ ] Load testing plan created
+
+### Compliance Notes
+
+[Document any exceptions or special considerations regarding constitution compliance]
+
+## Architecture & Design
+
+### High-Level Architecture
 
 ```
-specs/[###-feature]/
-├── plan.md              # This file (/speckit.plan command output)
-├── research.md          # Phase 0 output (/speckit.plan command)
-├── data-model.md        # Phase 1 output (/speckit.plan command)
-├── quickstart.md        # Phase 1 output (/speckit.plan command)
-├── contracts/           # Phase 1 output (/speckit.plan command)
-└── tasks.md             # Phase 2 output (/speckit.tasks command - NOT created by /speckit.plan)
+[Diagram or description of system architecture]
+- Component 1: [Purpose and responsibilities]
+- Component 2: [Purpose and responsibilities]
 ```
 
-### Source Code (repository root)
-<!--
-  ACTION REQUIRED: Replace the placeholder tree below with the concrete layout
-  for this feature. Delete unused options and expand the chosen structure with
-  real paths (e.g., apps/admin, packages/something). The delivered plan must
-  not include Option labels.
--->
+### Data Model
 
-```
-# [REMOVE IF UNUSED] Option 1: Single project (DEFAULT)
-src/
-├── models/
-├── services/
-├── cli/
-└── lib/
+See `data-model.md` for detailed entity definitions.
 
-tests/
-├── contract/
-├── integration/
-└── unit/
+Key entities:
+- [Entity 1]: [Brief description]
+- [Entity 2]: [Brief description]
 
-# [REMOVE IF UNUSED] Option 2: Web application (when "frontend" + "backend" detected)
-backend/
-├── src/
-│   ├── models/
-│   ├── services/
-│   └── api/
-└── tests/
+### API Contracts
 
-frontend/
-├── src/
-│   ├── components/
-│   ├── pages/
-│   └── services/
-└── tests/
+See `contracts/` directory for detailed API specifications.
 
-# [REMOVE IF UNUSED] Option 3: Mobile + API (when "iOS/Android" detected)
-api/
-└── [same as backend above]
+Key endpoints:
+- `[METHOD] /path`: [Purpose]
+- `[METHOD] /path`: [Purpose]
 
-ios/ or android/
-└── [platform-specific structure: feature modules, UI flows, platform tests]
-```
+## Implementation Phases
 
-**Structure Decision**: [Document the selected structure and reference the real
-directories captured above]
+### Phase 0: Research & Planning
+**Status**: [Not Started/In Progress/Complete]
 
-## Complexity Tracking
+Research tasks:
+- [ ] [Research item 1]
+- [ ] [Research item 2]
 
-*Fill ONLY if Constitution Check has violations that must be justified*
+**Output**: `research.md` with decisions and rationale
 
-| Violation | Why Needed | Simpler Alternative Rejected Because |
-|-----------|------------|-------------------------------------|
-| [e.g., 4th project] | [current need] | [why 3 projects insufficient] |
-| [e.g., Repository pattern] | [specific problem] | [why direct DB access insufficient] |
+### Phase 1: Foundation
+**Status**: [Not Started/In Progress/Complete]
+
+Tasks:
+- [ ] Set up project structure
+- [ ] Configure build tools and dependencies
+- [ ] Implement data models
+- [ ] Create API contracts
+- [ ] Set up testing framework
+
+**Output**: 
+- `data-model.md`
+- `contracts/*.yaml` or `contracts/*.graphql`
+- `quickstart.md`
+
+### Phase 2: Core Implementation
+**Status**: [Not Started/In Progress/Complete]
+
+See `tasks.md` for detailed, executable task breakdown.
+
+Major milestones:
+- [ ] [User Story 1 completion]
+- [ ] [User Story 2 completion]
+- [ ] [User Story 3 completion]
+
+### Phase 3: Integration & Polish
+**Status**: [Not Started/In Progress/Complete]
+
+Tasks:
+- [ ] End-to-end testing
+- [ ] Performance optimization
+- [ ] Accessibility audit
+- [ ] Documentation completion
+- [ ] Deployment preparation
+
+## Risk Assessment
+
+### Technical Risks
+
+| Risk | Probability | Impact | Mitigation |
+|------|------------|--------|------------|
+| [Risk 1] | [H/M/L] | [H/M/L] | [How to mitigate] |
+| [Risk 2] | [H/M/L] | [H/M/L] | [How to mitigate] |
+
+### Dependencies & Blockers
+
+- [Blocker 1]: [Description and resolution plan]
+- [Blocker 2]: [Description and resolution plan]
+
+## Timeline & Milestones
+
+| Milestone | Target Date | Dependencies | Status |
+|-----------|-------------|--------------|--------|
+| Research Complete | [DATE] | None | [Status] |
+| Foundation Complete | [DATE] | Research | [Status] |
+| MVP Ready | [DATE] | Foundation | [Status] |
+| Full Feature Complete | [DATE] | MVP | [Status] |
+
+## Success Validation
+
+Before marking this feature complete, verify:
+
+- [ ] All acceptance criteria from spec.md met
+- [ ] All constitution principles compliance verified
+- [ ] Test coverage meets thresholds
+- [ ] Performance targets achieved
+- [ ] Accessibility requirements met
+- [ ] Documentation complete
+- [ ] Code review approved
+- [ ] Stakeholder sign-off received
+
+## Notes & Decisions
+
+[Record important decisions, trade-offs, and context that future maintainers should know]

@@ -1,0 +1,51 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: id-generator
+  mvc:
+    pathmatch:
+      matching-strategy: ant_path_matcher
+
+# Snowflake配置
+snowflake:
+  worker-id: ${WORKER_ID:1}  # 从环境变量读取，默认为1
+  epoch: 1704067200000  # 2025-01-01 00:00:00 UTC
+  wait-on-clock-rollback: false
+  max-wait-millis: 5000
+
+# Actuator配置
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,prometheus,metrics,info
+  endpoint:
+    health:
+      show-details: always
+      show-components: always
+    prometheus:
+      enabled: true
+  metrics:
+    export:
+      prometheus:
+        enabled: true
+    tags:
+      application: ${spring.application.name}
+      worker-id: ${snowflake.worker-id}
+
+# 日志配置
+logging:
+  level:
+    root: INFO
+    com.example.idgen: DEBUG
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+
+# Swagger配置
+springfox:
+  documentation:
+    swagger-ui:
+      enabled: true
+
